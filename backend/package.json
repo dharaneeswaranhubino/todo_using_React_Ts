@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "nodemon --legacy-watch"
+    "start": "node init && nodemon --legacy-watch"
   },
   "keywords": [],
   "author": "",
